@@ -24,6 +24,9 @@ Start here:
   [`LISAanalysistools/docs/global-fit-deep-dives.md`](LISAanalysistools/docs/global-fit-deep-dives.md)
 - **LAT-specific guidance** (build/test/lint, backend architecture, stock
   global fits, ...) → [`LISAanalysistools/CLAUDE.md`](LISAanalysistools/CLAUDE.md)
+- **Reading the docs** (build and browse the six packages' dev-branch Sphinx
+  sites locally) →
+  [`LISAanalysistools/docs/browsing-docs-locally.md`](LISAanalysistools/docs/browsing-docs-locally.md)
 
 When a sub-repo has its own `CLAUDE.md`, it points back at
 `LISAanalysistools/docs/conventions.md` so the rules stay visible
